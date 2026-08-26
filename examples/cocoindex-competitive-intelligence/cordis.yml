@@ -1,0 +1,8 @@
+- name: '@deepseek-ai/dsh-system-prompt'
+- name: '@deepseek-ai/dsh-tools'
+- name: './tool-logger.ts'
+- name: './cocoindex-competitive-intelligence-tool.ts'
+  config:
+    autoRun: true
+    defaultDashboard: true
+    defaultQuery: enterprise
