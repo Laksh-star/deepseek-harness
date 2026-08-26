@@ -1,0 +1,9 @@
+- insert:
+    - id: gst-invoice-summarizer
+      name: '/Users/ln-mini/Documents/Medley projects/deepseek-harness/examples/gst-invoice-summarizer/gst-invoice-tool.ts'
+      config:
+        autoRun: false
+        defaultFolder: '/Users/ln-mini/Downloads/GST-August2026'
+        defaultOutputDir: '/Users/ln-mini/Downloads/GST-August2026/gst-summary-output'
+        defaultWriteFiles: true
+        defaultMaskSensitive: true

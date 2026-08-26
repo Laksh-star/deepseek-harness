@@ -1,0 +1,8 @@
+- insert:
+    - id: cocoindex-competitive-intelligence
+      name: '/Users/ln-mini/Documents/Medley projects/deepseek-harness/examples/cocoindex-competitive-intelligence/cocoindex-competitive-intelligence-tool.ts'
+      config:
+        autoRun: false
+        defaultRepo: '/Users/ln-mini/Documents/Medley projects/competitive-intelligence'
+        defaultDashboard: true
+        defaultQuery: enterprise

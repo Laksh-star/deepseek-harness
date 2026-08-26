@@ -1,0 +1,9 @@
+- insert:
+    - id: x-trend-archive-inspector
+      name: '/Users/ln-mini/Documents/Medley projects/deepseek-harness/examples/x-trend-archive-inspector/x-trend-archive-tool.ts'
+      config:
+        autoRun: false
+        defaultArchiveRoot: '/Users/ln-mini/Documents/Medley projects/content-os/exports/x-twitter'
+        defaultDate: '2026-08-20'
+        defaultOutputDir: '/Users/ln-mini/Documents/Medley projects/content-os/exports/x-twitter/harness-spikes/x-trend-archive-inspector'
+        defaultWriteFiles: true

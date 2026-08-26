@@ -1,0 +1,7 @@
+{
+  "name": "read-only-tool-spike",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Keyless read-only tool registration spike"
+}
